@@ -23,6 +23,7 @@ window.I18n.register('zh-Hans', {
     'title.alt': '森美兰客家文化博物馆・传统日常再现',
     'title.image': 'assets/images/title/title-20260904-simplified.webp',
     'menu.start': '出发',
+    'menu.ar': 'AR 体验',
     'menu.exit': '返回现在',
     'credits.label': '单位信息',
     'credits.guidance': '指导单位',

@@ -1,14 +1,14 @@
 // 同網域的其他遊戲也會讀寫 Cache Storage；前綴必須是本遊戲專用，且不可以 museum-web-game 開頭。
 const CACHE_PREFIX = 'meinong-hakka-game';
-const RELEASE_VERSION = 'v163';
+const RELEASE_VERSION = 'v164';
 const SHELL_CACHE = `${CACHE_PREFIX}-shell-${RELEASE_VERSION}`;
 const RUNTIME_CACHE = `${CACHE_PREFIX}-runtime-${RELEASE_VERSION}`;
 
 const SHELL_ASSETS = [
   './', 'index.html', 'manifest.json',
-  'style.css?v=161', 'css/station-shared.css?v=151', 'css/station-fire.css?v=153',
+  'style.css?v=164', 'css/station-shared.css?v=151', 'css/station-fire.css?v=153',
   'css/station-tea.css?v=2', 'css/station-cradle.css?v=2', 'css/cake-station-game.css?v=152',
-  'js/i18n/i18n.js?v=163', 'js/i18n/zh-Hant.js?v=161', 'js/i18n/zh-Hans.js?v=161',
+  'js/i18n/i18n.js?v=163', 'js/i18n/zh-Hant.js?v=163', 'js/i18n/zh-Hans.js?v=163',
   'js/core/Logger.js?v=114', 'js/core/ErrorReporter.js?v=114',
   'js/core/LoadingManager.js?v=116', 'js/core/AudioManager.js?v=114', 'js/core/HomeMusic.js?v=163', 'js/core/StartupUpdate.js?v=161', 'js/core/SceneManager.js?v=114',
   'js/data/stationCombinedStory.js?v=55', 'js/data/station34CombinedStory.js?v=56',

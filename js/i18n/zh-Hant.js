@@ -25,6 +25,7 @@ window.I18n.register('zh-Hant', {
     'title.alt': '森美蘭客家文化博物館・傳統日常再現',
     'title.image': 'assets/images/title/title-20260904.webp',
     'menu.start': '出發',
+    'menu.ar': 'AR 體驗',
     'menu.exit': '返回現在',
     'credits.label': '單位資訊',
     'credits.guidance': '指導單位',
