@@ -321,6 +321,13 @@ button {
 }
 #start-menu a.time-machine-btn:focus-visible { outline: 3px solid #fff4cf; outline-offset: 3px; }
 
+/* 手機橫向扣掉網址列後可能不到 300px 高：AR 與返回並排，避免「出發」壓到音樂按鈕。 */
+@media (max-height: 315px) {
+    #start-menu .menu-buttons { display: grid; grid-template-columns: 1fr 1fr; }
+    #start-menu #startBtn, #start-menu .lang-switch { grid-column: 1 / -1; }
+    #start-menu #arEntryLink, #start-menu #exitBtn { padding: 5px 4px; font-size: 14px; letter-spacing: 0.04em; }
+}
+
 #start-menu .time-machine-btn:hover { transform: scale(1.05); filter: brightness(1.1); }
 #start-menu .time-machine-btn:active { transform: scale(0.95); }
 
