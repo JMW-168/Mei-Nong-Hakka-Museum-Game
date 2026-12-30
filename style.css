@@ -286,7 +286,8 @@ button {
 .home-credit-role { font-size: clamp(10px, 1.1vw, 13px); color: #d9bd83; }
 .home-credit-name { font-size: clamp(11px, 1.35vw, 17px); font-weight: 500; line-height: 1.4; }
 
-@media (max-height: 460px) {
+/* 遊戲畫面固定 16:9，窄視窗的畫面高度也會不足，所以寬度也要判斷。 */
+@media (max-height: 460px), (max-width: 760px) {
     #start-menu .title-container { left: 5%; top: 6%; width: 48%; transform: none; }
     #start-menu .menu-buttons { bottom: 24%; gap: 6px; }
     #start-menu .menu-buttons .time-machine-btn { min-height: 40px; padding: 5px 14px; font-size: 18px; line-height: 1.3; }
