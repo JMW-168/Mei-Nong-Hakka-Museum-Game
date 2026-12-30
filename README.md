@@ -36,7 +36,9 @@
 
 ## 線上遊玩
 
-尚未部署。
+開發測試版（GitHub Pages）：<https://jmw-168.github.io/Mei-Nong-Hakka-Museum-Game/>
+
+目前仍使用原專案的關卡內容、標題圖與單位資訊，僅供測試，不是正式發布版本。
 
 ## 快速啟動
 

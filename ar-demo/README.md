@@ -3,7 +3,7 @@
 純靜態網頁，不需建置，也沒有後端。手機瀏覽器要開相機，網址必須是 HTTPS。
 
 - 電腦快速試玩：在專案根目錄執行 `python -m http.server 8770`，用 Chrome 開 <http://localhost:8770/ar-demo/>，把圖卡放到視訊鏡頭前。
-- 手機測試：美濃版尚未部署，需要 HTTPS 網址才能用手機開相機。
+- 手機測試：用手機開 <https://jmw-168.github.io/Mei-Nong-Hakka-Museum-Game/ar-demo/>，允許相機後對準圖卡。
 - 圖卡：`marker-card.pdf`，用霧面紙、以實際大小列印。
 - 網址加 `?cam=low` 會改用較低的相機解析度（要求 640×480），畫面卡頓時可比較。
 
