@@ -2,7 +2,7 @@
 // 不引入 i18n 套件：每個語言一個字典檔（js/i18n/<locale>.js）呼叫 I18n.register()，
 // 介面透過 t(key, tokens) 取字串，靜態 DOM 用 data-i18n / data-i18n-attr 標記。
 const I18n = {
-    STORAGE_KEY: 'museum-game-lang',
+    STORAGE_KEY: 'meinong-hakka-game-lang',
     DEFAULT_LOCALE: 'zh-Hans',
     SUPPORTED: ['zh-Hant', 'zh-Hans'],
 

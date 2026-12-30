@@ -81,7 +81,7 @@ function loadI18n(extra = {}) {
     I18n.setLocale('zh-Hant');
     assert.strictEqual(I18n.getLocale(), 'zh-Hant');
     assert.strictEqual(changed, 'zh-Hant', 'onChange 應觸發');
-    assert.strictEqual(ls.getItem('museum-game-lang'), 'zh-Hant', '應寫入 localStorage');
+    assert.strictEqual(ls.getItem('meinong-hakka-game-lang'), 'zh-Hant', '應寫入 localStorage');
     assert.strictEqual(t('menu.start'), '出發', '切換後取繁體');
 
     I18n.setLocale('fr'); // 非法
@@ -95,7 +95,7 @@ function loadI18n(extra = {}) {
     assert.strictEqual(I18n.getStoredLocale(), 'zh-Hans', '非法記憶值回退簡體');
 
     const goodLs = makeLocalStorage();
-    goodLs.setItem('museum-game-lang', 'zh-Hant');
+    goodLs.setItem('meinong-hakka-game-lang', 'zh-Hant');
     const b = loadI18n({ localStorage: goodLs });
     assert.strictEqual(b.I18n.init(), 'zh-Hant', '有效記憶值生效');
 

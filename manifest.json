@@ -1,7 +1,7 @@
 {
-  "short_name": "Museum Game",
-  "name": "Museum Web Game",
-  "description": "探索博物館展覽與地方文化故事的互動遊戲",
+  "short_name": "美濃遊戲",
+  "name": "美濃客家文物館 館內數位遊戲（開發版）",
+  "description": "美濃客家文物館館內數位遊戲，開發中版本。",
   "icons": [
     {
       "src": "assets/icons/icon-16.png",

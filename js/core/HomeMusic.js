@@ -8,11 +8,11 @@ const HomeMusic = {
         this.button = document.getElementById('home-music-toggle');
         this.player = window.AudioManager?.bgMusic;
         if (!this.player || !this.button) return;
-        try { this.disabled = localStorage.getItem('home-music-disabled') === 'true'; } catch (_) {}
+        try { this.disabled = localStorage.getItem('meinong-hakka-game-music-disabled') === 'true'; } catch (_) {}
         this.button.addEventListener('click', () => {
             // 被自動播放政策擋住時，此按鈕直接啟動；播放中則關閉。
             this.disabled = !this.player.paused && !this.disabled;
-            try { localStorage.setItem('home-music-disabled', String(this.disabled)); } catch (_) {}
+            try { localStorage.setItem('meinong-hakka-game-music-disabled', String(this.disabled)); } catch (_) {}
             if (this.disabled) this.player.pause();
             else this.play();
             this.render();

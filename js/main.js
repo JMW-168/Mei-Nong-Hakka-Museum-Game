@@ -2,9 +2,10 @@
 let gameMode = null;
 let deferredInstallPrompt = null;
 
-// 僅在業主交付站送出 GA4，開發與測試 Pages 不會污染正式使用數據。
-const GA4_MEASUREMENT_ID = 'G-PKVJPFCPDZ';
-const GA4_ALLOWED_HOST = 'persatuankebudayaanhakkagame-gif.github.io';
+// GA4 停用中：待美濃館方提供評估 ID 與正式網域。兩項都填妥才會送出資料，
+// 且僅限正式網域，開發與測試站不會污染正式使用數據。
+const GA4_MEASUREMENT_ID = '';
+const GA4_ALLOWED_HOST = '';
 const GA4_LABELS = {
     event: {
         home_start_click: '首頁：開始體驗',
@@ -79,7 +80,8 @@ function ga4Label(group, rawValue) {
 }
 
 function isGa4Enabled() {
-    return window.location.hostname === GA4_ALLOWED_HOST;
+    return Boolean(GA4_MEASUREMENT_ID && GA4_ALLOWED_HOST)
+        && window.location.hostname === GA4_ALLOWED_HOST;
 }
 
 function initGa4() {

@@ -2,6 +2,7 @@ const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const { TEST_HOST, withTestGa4Config } = require('./ga4-test-config');
 
 const root = path.resolve(__dirname, '..');
 const main = fs.readFileSync(path.join(root, 'js', 'main.js'), 'utf8');
@@ -10,14 +11,14 @@ const calls = [];
 let locale = 'zh-Hant';
 const context = {
     window: {
-        location: { hostname: 'persatuankebudayaanhakkagame-gif.github.io' },
+        location: { hostname: TEST_HOST },
         I18n: { getLocale: () => locale },
         gtag: (...args) => calls.push(args)
     },
     document: { documentElement: { lang: 'zh-Hant' } }
 };
 vm.createContext(context);
-vm.runInContext(trackingSource, context);
+vm.runInContext(withTestGa4Config(trackingSource), context);
 
 const cases = [
     ['home_start_click', {}, { event_label: '首頁：開始體驗' }],

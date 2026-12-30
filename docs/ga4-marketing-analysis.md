@@ -1,5 +1,7 @@
 # GA4 中文標籤與行銷分析設定
 
+> 美濃專案現況：GA4 停用中，尚未取得館方的評估 ID 與正式網域。本文件沿用自前一專案，供日後啟用時參考；`example.com` 為示意網址，不可印成 QR code。
+
 ## 目前狀態
 
 程式會保留既有 raw ID，並為事件、關卡、入口、入口類型、遊玩模式、離開方式與語言加送固定繁體中文 Label。Label 不隨玩家選擇的繁簡介面改變；遇到未知 raw 值時，Label 會保留該 raw 值，避免資料消失。
@@ -30,9 +32,9 @@
 
 | 用途 | 專屬入口連結 | 使用位置 |
 | --- | --- | --- |
-| 館內一般 | [館內入口](https://persatuankebudayaanhakkagame-gif.github.io/Museum-Web-Game/?utm_source=museum&utm_medium=qr&utm_campaign=onsite) | 館內固定 QR code |
-| 推廣活動 | [推廣入口](https://persatuankebudayaanhakkagame-gif.github.io/Museum-Web-Game/?utm_source=promotion&utm_medium=qr&utm_campaign=promo_2026) | 一般活動的宣傳品；可依活動改 campaign 代碼 |
-| 班級示範 | [班級 01 範例入口](https://persatuankebudayaanhakkagame-gif.github.io/Museum-Web-Game/?utm_source=school&utm_medium=qr&utm_campaign=class_01) | 範例；各班或各場次請換不同代碼 |
+| 館內一般 | [館內入口](https://example.com/?utm_source=museum&utm_medium=qr&utm_campaign=onsite) | 館內固定 QR code |
+| 推廣活動 | [推廣入口](https://example.com/?utm_source=promotion&utm_medium=qr&utm_campaign=promo_2026) | 一般活動的宣傳品；可依活動改 campaign 代碼 |
+| 班級示範 | [班級 01 範例入口](https://example.com/?utm_source=school&utm_medium=qr&utm_campaign=class_01) | 範例；各班或各場次請換不同代碼 |
 
 建議用一致的小寫英文、數字與底線管理代碼，將「代碼、活動名稱、日期、負責人」記在內部清單；不要把人名或其他識別資料放在 UTM。改代碼要連同該次 QR code 一起更新；舊 QR code 仍會指向原代碼。
 

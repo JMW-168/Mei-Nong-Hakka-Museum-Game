@@ -2,6 +2,7 @@ const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const { TEST_HOST, withTestGa4Config } = require('./ga4-test-config');
 
 const root = path.resolve(__dirname, '..');
 const main = fs.readFileSync(path.join(root, 'js', 'main.js'), 'utf8');
@@ -11,7 +12,7 @@ const listeners = {};
 let now = 1000;
 const context = {
     window: {
-        location: { hostname: 'persatuankebudayaanhakkagame-gif.github.io' },
+        location: { hostname: TEST_HOST },
         I18n: { getLocale: () => 'zh-Hant' },
         gtag: (...args) => calls.push(args),
         addEventListener: (type, handler) => { listeners[type] = handler; }
@@ -20,7 +21,7 @@ const context = {
     performance: { now: () => now }
 };
 vm.createContext(context);
-vm.runInContext(analyticsSource, context);
+vm.runInContext(withTestGa4Config(analyticsSource), context);
 
 const journey = context.window.FullStoryAnalytics;
 const station = context.window.GameAnalytics;
